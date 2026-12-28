@@ -145,3 +145,9 @@ https://github.com/readmeio/rdme
 https://github.com/questdb/rust-maven-plugin
 https://github.com/coinbase/mesh-bitcoin
 https://github.com/mattermost/mattermost-plugin-zoom
+https://github.com/cerulion-inc/cerulion
+https://github.com/interfere-inc/landmines
+https://github.com/fosrl/pangolin
+https://github.com/Hebbian-Robotics/hflow
+https://github.com/Hebbian-Robotics/rua
+https://github.com/chatwoot/docs

@@ -63,14 +63,6 @@
     "stage": "Early",
     "yc_url": "https://www.ycombinator.com/companies/continue"
   },
-  "reworkd/AgentGPT": {
-    "name": "Reworkd",
-    "batch": "Summer 2023",
-    "is_hiring": false,
-    "team_size": 1,
-    "stage": "Early",
-    "yc_url": "https://www.ycombinator.com/companies/reworkd"
-  },
   "questdb/questdb": {
     "name": "QuestDB",
     "batch": "Summer 2020",
@@ -91,7 +83,7 @@
     "name": "Infisical",
     "batch": "Winter 2023",
     "is_hiring": true,
-    "team_size": 70,
+    "team_size": 85,
     "stage": "Growth",
     "yc_url": "https://www.ycombinator.com/companies/infisical"
   },
@@ -106,8 +98,8 @@
   "paradedb/paradedb": {
     "name": "ParadeDB",
     "batch": "Summer 2023",
-    "is_hiring": true,
-    "team_size": 11,
+    "is_hiring": false,
+    "team_size": 12,
     "stage": "Early",
     "yc_url": "https://www.ycombinator.com/companies/paradedb"
   },
@@ -131,7 +123,7 @@
     "name": "Chatwoot",
     "batch": "Winter 2021",
     "is_hiring": false,
-    "team_size": 12,
+    "team_size": 14,
     "stage": "Early",
     "yc_url": "https://www.ycombinator.com/companies/chatwoot"
   },
@@ -283,7 +275,7 @@
     "name": "Firecrawl",
     "batch": "Summer 2022",
     "is_hiring": true,
-    "team_size": 3,
+    "team_size": 46,
     "stage": "Growth",
     "yc_url": "https://www.ycombinator.com/companies/firecrawl"
   },
@@ -327,14 +319,6 @@
     "stage": "Growth",
     "yc_url": "https://www.ycombinator.com/companies/docker"
   },
-  "reworkd/tarsier": {
-    "name": "Reworkd",
-    "batch": "Summer 2023",
-    "is_hiring": false,
-    "team_size": 1,
-    "stage": "Early",
-    "yc_url": "https://www.ycombinator.com/companies/reworkd"
-  },
   "docker/mcp-gateway": {
     "name": "Docker",
     "batch": "Summer 2010",
@@ -355,7 +339,7 @@
     "name": "Chatwoot",
     "batch": "Winter 2021",
     "is_hiring": false,
-    "team_size": 12,
+    "team_size": 14,
     "stage": "Early",
     "yc_url": "https://www.ycombinator.com/companies/chatwoot"
   },
@@ -408,17 +392,17 @@
     "yc_url": "https://www.ycombinator.com/companies/aden"
   },
   "traceroot-ai/traceroot": {
-    "name": "TraceRoot.AI",
+    "name": "traceroot",
     "batch": "Summer 2025",
     "is_hiring": true,
     "team_size": 4,
     "stage": "Early",
-    "yc_url": "https://www.ycombinator.com/companies/traceroot-ai"
+    "yc_url": "https://www.ycombinator.com/companies/traceroot"
   },
   "usemoss/moss": {
     "name": "Moss",
     "batch": "Fall 2025",
-    "is_hiring": true,
+    "is_hiring": false,
     "team_size": 5,
     "stage": "Early",
     "yc_url": "https://www.ycombinator.com/companies/moss"
@@ -567,14 +551,6 @@
     "stage": "Early",
     "yc_url": "https://www.ycombinator.com/companies/smooth"
   },
-  "hegelai/prompttools": {
-    "name": "Hegel AI",
-    "batch": "Summer 2023",
-    "is_hiring": false,
-    "team_size": 2,
-    "stage": "Early",
-    "yc_url": "https://www.ycombinator.com/companies/hegel-ai"
-  },
   "ueberdosis/hocuspocus": {
     "name": "Tiptap",
     "batch": "Summer 2023",
@@ -659,14 +635,14 @@
     "name": "Alpaca",
     "batch": "Winter 2019",
     "is_hiring": true,
-    "team_size": 150,
+    "team_size": 550,
     "stage": "Growth",
     "yc_url": "https://www.ycombinator.com/companies/alpaca"
   },
   "Escape-Technologies/graphman": {
     "name": "Escape",
     "batch": "Winter 2023",
-    "is_hiring": true,
+    "is_hiring": false,
     "team_size": 29,
     "stage": "Growth",
     "yc_url": "https://www.ycombinator.com/companies/escape"
@@ -772,7 +748,7 @@
     "batch": "Summer 2016",
     "is_hiring": true,
     "team_size": 1450,
-    "stage": "Early",
+    "stage": "Growth",
     "yc_url": "https://www.ycombinator.com/companies/meesho"
   },
   "supermedium/moonrider": {
@@ -908,14 +884,14 @@
     "batch": "Winter 2019",
     "is_hiring": false,
     "team_size": 22,
-    "stage": "Early",
+    "stage": "Growth",
     "yc_url": "https://www.ycombinator.com/companies/dagger"
   },
   "skyhook-io/radar": {
     "name": "Skyhook",
     "batch": "Winter 2023",
     "is_hiring": false,
-    "team_size": 7,
+    "team_size": 5,
     "stage": "Early",
     "yc_url": "https://www.ycombinator.com/companies/skyhook"
   },
@@ -1034,7 +1010,7 @@
   "anaralabs/lector": {
     "name": "Anara",
     "batch": "Summer 2024",
-    "is_hiring": true,
+    "is_hiring": false,
     "team_size": 5,
     "stage": "Early",
     "yc_url": "https://www.ycombinator.com/companies/anara"
@@ -1130,8 +1106,8 @@
   "respanai/respan-gateway": {
     "name": "Respan",
     "batch": "Winter 2024",
-    "is_hiring": true,
-    "team_size": 20,
+    "is_hiring": false,
+    "team_size": 16,
     "stage": "Early",
     "yc_url": "https://www.ycombinator.com/companies/respan"
   },
@@ -1166,5 +1142,53 @@
     "team_size": 120,
     "stage": "Growth",
     "yc_url": "https://www.ycombinator.com/companies/mattermost"
+  },
+  "cerulion-inc/cerulion": {
+    "name": "Cerulion",
+    "batch": "Summer 2024",
+    "is_hiring": true,
+    "team_size": 2,
+    "stage": "Early",
+    "yc_url": "https://www.ycombinator.com/companies/cerulion"
+  },
+  "interfere-inc/landmines": {
+    "name": "Interfere",
+    "batch": "Summer 2025",
+    "is_hiring": true,
+    "team_size": 8,
+    "stage": "Early",
+    "yc_url": "https://www.ycombinator.com/companies/interfere"
+  },
+  "fosrl/pangolin": {
+    "name": "Pangolin",
+    "batch": "Summer 2025",
+    "is_hiring": true,
+    "team_size": 3,
+    "stage": "Early",
+    "yc_url": "https://www.ycombinator.com/companies/pangolin"
+  },
+  "Hebbian-Robotics/hflow": {
+    "name": "Hebbian Robotics",
+    "batch": "Summer 2026",
+    "is_hiring": false,
+    "team_size": 2,
+    "stage": "Early",
+    "yc_url": "https://www.ycombinator.com/companies/hebbian-robotics"
+  },
+  "Hebbian-Robotics/rua": {
+    "name": "Hebbian Robotics",
+    "batch": "Summer 2026",
+    "is_hiring": false,
+    "team_size": 2,
+    "stage": "Early",
+    "yc_url": "https://www.ycombinator.com/companies/hebbian-robotics"
+  },
+  "chatwoot/docs": {
+    "name": "Chatwoot",
+    "batch": "Winter 2021",
+    "is_hiring": false,
+    "team_size": 14,
+    "stage": "Early",
+    "yc_url": "https://www.ycombinator.com/companies/chatwoot"
   }
 }

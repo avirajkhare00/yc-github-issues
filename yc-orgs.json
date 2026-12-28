@@ -163,22 +163,6 @@
       "amplitude"
     ]
   },
-  "lendup": {
-    "name": "LendUp",
-    "batch": "Winter 2012",
-    "status": "Inactive",
-    "github": [
-      "lendup"
-    ]
-  },
-  "tilt": {
-    "name": "Tilt",
-    "batch": "Winter 2012",
-    "status": "Acquired",
-    "github": [
-      "Crowdtilt"
-    ]
-  },
   "swiftype": {
     "name": "Swiftype",
     "batch": "Winter 2012",
@@ -201,14 +185,6 @@
     "status": "Active",
     "github": [
       "pervices"
-    ]
-  },
-  "loom": {
-    "name": "Loom",
-    "batch": "Winter 2012",
-    "status": "Acquired",
-    "github": [
-      "loomhq"
     ]
   },
   "yourmechanic": {
@@ -258,14 +234,6 @@
     "status": "Acquired",
     "github": [
       "freshplum"
-    ]
-  },
-  "clutch": {
-    "name": "Clutch",
-    "batch": "Summer 2011",
-    "status": "Acquired",
-    "github": [
-      "clutch-creator"
     ]
   },
   "apollo": {
@@ -434,14 +402,6 @@
       "MobileWorks"
     ]
   },
-  "kicksend": {
-    "name": "Kicksend",
-    "batch": "Summer 2011",
-    "status": "Inactive",
-    "github": [
-      "Kicksend"
-    ]
-  },
   "imgix": {
     "name": "Imgix",
     "batch": "Summer 2011",
@@ -507,7 +467,6 @@
       "singlestore-labs",
       "memsql",
       "SDB-Support",
-      "singlestore-dryrun",
       "singlestoredb"
     ]
   },
@@ -652,7 +611,7 @@
   "zerocater": {
     "name": "Zerocater",
     "batch": "Winter 2011",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "ZeroCater"
     ]
@@ -698,14 +657,6 @@
     "status": "Acquired",
     "github": [
       "Simperium"
-    ]
-  },
-  "habit-labs": {
-    "name": "Habit Labs",
-    "batch": "Summer 2010",
-    "status": "Inactive",
-    "github": [
-      "habitlabs"
     ]
   },
   "demandsphere": {
@@ -830,14 +781,6 @@
       "CardpoolGiftCards"
     ]
   },
-  "movity": {
-    "name": "Movity",
-    "batch": "Winter 2010",
-    "status": "Acquired",
-    "github": [
-      "movity"
-    ]
-  },
   "notifo": {
     "name": "Notifo",
     "batch": "Winter 2010",
@@ -959,14 +902,6 @@
       "cloudant-labs"
     ]
   },
-  "snipd": {
-    "name": "Snipd",
-    "batch": "Summer 2008",
-    "status": "Inactive",
-    "github": [
-      "snipd-app"
-    ]
-  },
   "trigger": {
     "name": "Trigger",
     "batch": "Winter 2008",
@@ -1008,14 +943,6 @@
       "heroku-reference-apps",
       "herokumx",
       "heroku-buildpacks"
-    ]
-  },
-  "280-north": {
-    "name": "280 North",
-    "batch": "Winter 2008",
-    "status": "Acquired",
-    "github": [
-      "280north"
     ]
   },
   "songkick": {
@@ -1140,22 +1067,6 @@
       "CanopyLabsSoftwareInc"
     ]
   },
-  "kamcord": {
-    "name": "Kamcord",
-    "batch": "Summer 2012",
-    "status": "Acquired",
-    "github": [
-      "kamcord"
-    ]
-  },
-  "statwing": {
-    "name": "Statwing",
-    "batch": "Summer 2012",
-    "status": "Acquired",
-    "github": [
-      "Statwing"
-    ]
-  },
   "rainforest": {
     "name": "Rainforest",
     "batch": "Summer 2012",
@@ -1178,14 +1089,6 @@
     "status": "Acquired",
     "github": [
       "OmniVirt"
-    ]
-  },
-  "streem": {
-    "name": "Streem",
-    "batch": "Summer 2012",
-    "status": "Acquired",
-    "github": [
-      "streem"
     ]
   },
   "human-dx": {
@@ -1261,14 +1164,6 @@
     "status": "Acquired",
     "github": [
       "Clever"
-    ]
-  },
-  "vayable": {
-    "name": "Vayable",
-    "batch": "Summer 2012",
-    "status": "Acquired",
-    "github": [
-      "Vayable"
     ]
   },
   "smartasset": {
@@ -1464,8 +1359,8 @@
     "status": "Active",
     "github": [
       "plivo",
-      "plivocx",
       "plivo-labs",
+      "plivocx",
       "coengage-com"
     ]
   },
@@ -1493,36 +1388,12 @@
       "9gag"
     ]
   },
-  "styleup": {
-    "name": "StyleUp",
-    "batch": "Winter 2013",
-    "status": "Active",
-    "github": [
-      "thestyleup"
-    ]
-  },
   "screenhero": {
     "name": "Screenhero",
     "batch": "Winter 2013",
     "status": "Acquired",
     "github": [
       "screenhero"
-    ]
-  },
-  "appcubator": {
-    "name": "Appcubator",
-    "batch": "Winter 2013",
-    "status": "Inactive",
-    "github": [
-      "appcubator"
-    ]
-  },
-  "paytango": {
-    "name": "PayTango",
-    "batch": "Winter 2013",
-    "status": "Inactive",
-    "github": [
-      "paytango"
     ]
   },
   "padlet": {
@@ -1576,14 +1447,6 @@
       "strikingly"
     ]
   },
-  "meldium": {
-    "name": "Meldium",
-    "batch": "Winter 2013",
-    "status": "Acquired",
-    "github": [
-      "meldium"
-    ]
-  },
   "swapbox": {
     "name": "Swapbox",
     "batch": "Winter 2013",
@@ -1616,14 +1479,6 @@
       "SimplyInsured"
     ]
   },
-  "crowdmed": {
-    "name": "CrowdMed",
-    "batch": "Winter 2013",
-    "status": "Inactive",
-    "github": [
-      "crowdmed"
-    ]
-  },
   "wefunder": {
     "name": "Wefunder",
     "batch": "Winter 2013",
@@ -1654,14 +1509,6 @@
     "status": "Active",
     "github": [
       "Watsi"
-    ]
-  },
-  "standard-treasury": {
-    "name": "Standard Treasury",
-    "batch": "Summer 2013",
-    "status": "Acquired",
-    "github": [
-      "standardtreasury-internal"
     ]
   },
   "stackmachine": {
@@ -1712,22 +1559,6 @@
     "status": "Active",
     "github": [
       "Estimote"
-    ]
-  },
-  "floobits": {
-    "name": "Floobits",
-    "batch": "Summer 2013",
-    "status": "Inactive",
-    "github": [
-      "Floobits"
-    ]
-  },
-  "hum": {
-    "name": "Hum",
-    "batch": "Summer 2013",
-    "status": "Inactive",
-    "github": [
-      "letshum"
     ]
   },
   "cratejoy": {
@@ -1824,14 +1655,6 @@
     "status": "Acquired",
     "github": [
       "StatusPage"
-    ]
-  },
-  "soundfocus": {
-    "name": "SoundFocus",
-    "batch": "Summer 2013",
-    "status": "Inactive",
-    "github": [
-      "soundfocus"
     ]
   },
   "true-link": {
@@ -2079,14 +1902,6 @@
       "piinpoint"
     ]
   },
-  "pipelinedb": {
-    "name": "PipelineDB",
-    "batch": "Winter 2014",
-    "status": "Acquired",
-    "github": [
-      "pipelinedb"
-    ]
-  },
   "povio": {
     "name": "Povio",
     "batch": "Winter 2014",
@@ -2118,14 +1933,6 @@
     "status": "Inactive",
     "github": [
       "edyn"
-    ]
-  },
-  "style-lend": {
-    "name": "Style Lend",
-    "batch": "Winter 2014",
-    "status": "Inactive",
-    "github": [
-      "stylelend"
     ]
   },
   "guesty": {
@@ -2217,14 +2024,6 @@
       "framed-data"
     ]
   },
-  "immunity-project": {
-    "name": "Immunity Project",
-    "batch": "Winter 2014",
-    "status": "Active",
-    "github": [
-      "immunityproject"
-    ]
-  },
   "aptible": {
     "name": "Aptible",
     "batch": "Summer 2014",
@@ -2255,14 +2054,6 @@
     "status": "Acquired",
     "github": [
       "bitaccess"
-    ]
-  },
-  "carlypso": {
-    "name": "Carlypso",
-    "batch": "Summer 2014",
-    "status": "Acquired",
-    "github": [
-      "Carlypso"
     ]
   },
   "checkr": {
@@ -2297,14 +2088,6 @@
       "flytenow"
     ]
   },
-  "taxa-biotechnologies": {
-    "name": "TAXA Biotechnologies",
-    "batch": "Summer 2014",
-    "status": "Inactive",
-    "github": [
-      "Taxa"
-    ]
-  },
   "govpredict": {
     "name": "GovPredict",
     "batch": "Summer 2014",
@@ -2319,23 +2102,6 @@
     "status": "Acquired",
     "github": [
       "blockspring"
-    ]
-  },
-  "hublo": {
-    "name": "Hublo",
-    "batch": "Summer 2014",
-    "status": "Acquired",
-    "github": [
-      "hublo",
-      "hublo-co"
-    ]
-  },
-  "impraise": {
-    "name": "Impraise",
-    "batch": "Summer 2014",
-    "status": "Acquired",
-    "github": [
-      "impraise"
     ]
   },
   "protocol-labs": {
@@ -2376,14 +2142,6 @@
     "status": "Inactive",
     "github": [
       "naytev"
-    ]
-  },
-  "neptune-io": {
-    "name": "Neptune.io",
-    "batch": "Summer 2014",
-    "status": "Inactive",
-    "github": [
-      "neptuneio"
     ]
   },
   "permutive": {
@@ -2434,14 +2192,6 @@
     "status": "Active",
     "github": [
       "usergems"
-    ]
-  },
-  "apto-payments": {
-    "name": "Apto Payments",
-    "batch": "Summer 2014",
-    "status": "Acquired",
-    "github": [
-      "AptoPayments"
     ]
   },
   "shipbob": {
@@ -2499,14 +2249,6 @@
     "status": "Acquired",
     "github": [
       "womendotcom"
-    ]
-  },
-  "zoomer": {
-    "name": "Zoomer",
-    "batch": "Summer 2014",
-    "status": "Inactive",
-    "github": [
-      "zoomer"
     ]
   },
   "front": {
@@ -2596,7 +2338,8 @@
     "status": "Active",
     "github": [
       "mezmo",
-      "logdna"
+      "logdna",
+      "mezmohq"
     ]
   },
   "numerion-labs": {
@@ -2717,14 +2460,6 @@
       "readmeio"
     ]
   },
-  "shift-messenger": {
-    "name": "Shift Messenger",
-    "batch": "Winter 2015",
-    "status": "Inactive",
-    "github": [
-      "shift-messenger"
-    ]
-  },
   "sails-co": {
     "name": "Sails Co.",
     "batch": "Winter 2015",
@@ -2811,6 +2546,7 @@
     "batch": "Winter 2015",
     "status": "Public",
     "github": [
+      "gitlabhq",
       "runcitadel",
       "thegooddocsproject"
     ]
@@ -3206,7 +2942,7 @@
   "picktrace": {
     "name": "PickTrace",
     "batch": "Summer 2015",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "picktrace"
     ]
@@ -3225,14 +2961,6 @@
     "status": "Active",
     "github": [
       "scentbird"
-    ]
-  },
-  "shape-shapescale": {
-    "name": "Shape (ShapeScale)",
-    "batch": "Summer 2015",
-    "status": "Active",
-    "github": [
-      "ShapeScale"
     ]
   },
   "shred-video": {
@@ -3290,14 +3018,6 @@
     "status": "Acquired",
     "github": [
       "AuroAi"
-    ]
-  },
-  "klarismo": {
-    "name": "Klarismo",
-    "batch": "Summer 2015",
-    "status": "Inactive",
-    "github": [
-      "Klarismo"
     ]
   },
   "bitmovin": {
@@ -3448,31 +3168,6 @@
       "focal-systems"
     ]
   },
-  "loop-genomics": {
-    "name": "Loop Genomics",
-    "batch": "Winter 2016",
-    "status": "Acquired",
-    "github": [
-      "loopgenomics"
-    ]
-  },
-  "uplabs": {
-    "name": "UpLabs",
-    "batch": "Winter 2016",
-    "status": "Inactive",
-    "github": [
-      "flutter-ui-challenges",
-      "UpLabsHQ"
-    ]
-  },
-  "worldcover": {
-    "name": "WorldCover",
-    "batch": "Winter 2016",
-    "status": "Inactive",
-    "github": [
-      "WorldCover"
-    ]
-  },
   "able-health": {
     "name": "Able Health",
     "batch": "Winter 2016",
@@ -3492,7 +3187,7 @@
   "deako": {
     "name": "Deako",
     "batch": "Winter 2016",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "DeakoLights"
     ]
@@ -3569,14 +3264,6 @@
     "github": [
       "superside-oss",
       "Konsus"
-    ]
-  },
-  "interstate-analytics": {
-    "name": "Interstate Analytics",
-    "batch": "Winter 2016",
-    "status": "Inactive",
-    "github": [
-      "interstateanalytics"
     ]
   },
   "podium": {
@@ -4197,14 +3884,6 @@
       "tryScribe"
     ]
   },
-  "riley": {
-    "name": "Riley",
-    "batch": "Winter 2017",
-    "status": "Inactive",
-    "github": [
-      "GetRileyNow"
-    ]
-  },
   "rippling": {
     "name": "Rippling",
     "batch": "Winter 2017",
@@ -4224,7 +3903,7 @@
   "sleep-reset": {
     "name": "Sleep Reset",
     "batch": "Winter 2017",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "simplehabitapp"
     ]
@@ -4269,14 +3948,6 @@
     "status": "Active",
     "github": [
       "LedgerInvesting"
-    ]
-  },
-  "scaphold-io": {
-    "name": "Scaphold.io",
-    "batch": "Winter 2017",
-    "status": "Acquired",
-    "github": [
-      "scaphold-io"
     ]
   },
   "upcall": {
@@ -4381,14 +4052,6 @@
     "status": "Active",
     "github": [
       "alemhealthtech"
-    ]
-  },
-  "supr-daily": {
-    "name": "Supr Daily",
-    "batch": "Winter 2017",
-    "status": "Acquired",
-    "github": [
-      "SuprDaily"
     ]
   },
   "solugen": {
@@ -4538,28 +4201,12 @@
       "tryretool"
     ]
   },
-  "humi": {
-    "name": "Humi",
-    "batch": "Winter 2017",
-    "status": "Acquired",
-    "github": [
-      "Humi-HR"
-    ]
-  },
   "jerry-inc": {
     "name": "Jerry",
     "batch": "Summer 2017",
     "status": "Active",
     "github": [
       "getjerry"
-    ]
-  },
-  "elucd": {
-    "name": "Elucd",
-    "batch": "Summer 2017",
-    "status": "Acquired",
-    "github": [
-      "elucd"
     ]
   },
   "skyways": {
@@ -4668,14 +4315,6 @@
       "greoapp"
     ]
   },
-  "escher-reality": {
-    "name": "Escher Reality",
-    "batch": "Summer 2017",
-    "status": "Acquired",
-    "github": [
-      "EscherReality"
-    ]
-  },
   "prelim": {
     "name": "Prelim",
     "batch": "Summer 2017",
@@ -4741,14 +4380,6 @@
       "Tpaga"
     ]
   },
-  "storyboard": {
-    "name": "Storyboard",
-    "batch": "Summer 2017",
-    "status": "Inactive",
-    "github": [
-      "Storyboard-fm"
-    ]
-  },
   "newfront-insurance": {
     "name": "Newfront",
     "batch": "Winter 2018",
@@ -4797,28 +4428,12 @@
       "muzzapp"
     ]
   },
-  "headstart": {
-    "name": "Headstart",
-    "batch": "Summer 2017",
-    "status": "Acquired",
-    "github": [
-      "headstart-app"
-    ]
-  },
   "may-mobility": {
     "name": "May Mobility",
     "batch": "Summer 2017",
     "status": "Active",
     "github": [
       "maymobility"
-    ]
-  },
-  "gamelynx": {
-    "name": "Gamelynx",
-    "batch": "Summer 2017",
-    "status": "Inactive",
-    "github": [
-      "gamelynx"
     ]
   },
   "zendar": {
@@ -4903,14 +4518,6 @@
       "PullRequestInc"
     ]
   },
-  "coderwall": {
-    "name": "CoderWall",
-    "batch": "Winter 2012",
-    "status": "Acquired",
-    "github": [
-      "assemblymade"
-    ]
-  },
   "sketchbox": {
     "name": "Sketchbox",
     "batch": "Winter 2018",
@@ -4954,7 +4561,7 @@
   "beanstalk": {
     "name": "Beanstalk",
     "batch": "Winter 2018",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "Beanstalk-Farms"
     ]
@@ -5086,8 +4693,8 @@
     "status": "Active",
     "github": [
       "draftbit",
-      "draftbit-apps",
-      "draftbit-apps-v2"
+      "draftbit-apps-v2",
+      "draftbit-apps"
     ]
   },
   "meitre": {
@@ -5112,14 +4719,6 @@
     "status": "Active",
     "github": [
       "BioRender-Team"
-    ]
-  },
-  "openland": {
-    "name": "Openland",
-    "batch": "Winter 2018",
-    "status": "Inactive",
-    "github": [
-      "openland"
     ]
   },
   "sqreen": {
@@ -5213,7 +4812,7 @@
   "sharpestminds": {
     "name": "SharpestMinds",
     "batch": "Winter 2018",
-    "status": "Acquired",
+    "status": "Inactive",
     "github": [
       "SharpestProjects",
       "sharpest-minds"
@@ -5258,8 +4857,7 @@
     "batch": "Winter 2018",
     "status": "Public",
     "github": [
-      "Groww-OSS",
-      "GrowwOld"
+      "Groww-OSS"
     ]
   },
   "memora-health": {
@@ -5456,22 +5054,6 @@
       "PHIAR"
     ]
   },
-  "owny": {
-    "name": "OWNY",
-    "batch": "Summer 2018",
-    "status": "Active",
-    "github": [
-      "RealtyBits"
-    ]
-  },
-  "user-hero": {
-    "name": "User Hero",
-    "batch": "Summer 2018",
-    "status": "Inactive",
-    "github": [
-      "user-hero-app"
-    ]
-  },
   "modern-treasury": {
     "name": "Modern Treasury",
     "batch": "Summer 2018",
@@ -5625,14 +5207,6 @@
     "status": "Active",
     "github": [
       "tallpoppyio"
-    ]
-  },
-  "labelflow": {
-    "name": "LabelFlow",
-    "batch": "Summer 2018",
-    "status": "Inactive",
-    "github": [
-      "labelflow"
     ]
   },
   "easol": {
@@ -5809,7 +5383,7 @@
     "batch": "Summer 2018",
     "status": "Active",
     "github": [
-      "cowrywise"
+      "cowrywiseHQ"
     ]
   },
   "mutiny": {
@@ -6085,22 +5659,6 @@
       "community-phone-company"
     ]
   },
-  "basilica": {
-    "name": "Basilica",
-    "batch": "Winter 2019",
-    "status": "Inactive",
-    "github": [
-      "basilica-ai"
-    ]
-  },
-  "weathercheck": {
-    "name": "WeatherCheck",
-    "batch": "Winter 2019",
-    "status": "Active",
-    "github": [
-      "WeatherCheck"
-    ]
-  },
   "sapling-ai": {
     "name": "Sapling.ai",
     "batch": "Winter 2019",
@@ -6164,14 +5722,6 @@
     "status": "Acquired",
     "github": [
       "vislyhq"
-    ]
-  },
-  "evo-do": {
-    "name": "Evo.Do",
-    "batch": "Winter 2019",
-    "status": "Inactive",
-    "github": [
-      "evodo"
     ]
   },
   "elph": {
@@ -6461,28 +6011,12 @@
       "glideapps"
     ]
   },
-  "datamode": {
-    "name": "Datamode",
-    "batch": "Winter 2019",
-    "status": "Inactive",
-    "github": [
-      "datamode"
-    ]
-  },
   "axdraft": {
     "name": "AXDRAFT",
     "batch": "Winter 2019",
     "status": "Acquired",
     "github": [
       "axdraft"
-    ]
-  },
-  "cuanto": {
-    "name": "Cuanto",
-    "batch": "Winter 2019",
-    "status": "Active",
-    "github": [
-      "cuanto-app"
     ]
   },
   "rune": {
@@ -6565,14 +6099,6 @@
       "rct-ai"
     ]
   },
-  "memfault": {
-    "name": "Memfault",
-    "batch": "Winter 2019",
-    "status": "Acquired",
-    "github": [
-      "memfault"
-    ]
-  },
   "buy-me-a-coffee": {
     "name": "Buy Me a Coffee",
     "batch": "Winter 2019",
@@ -6587,15 +6113,6 @@
     "status": "Active",
     "github": [
       "shefhq"
-    ]
-  },
-  "spiral-genetics": {
-    "name": "Spiral Genetics",
-    "batch": "Winter 2019",
-    "status": "Inactive",
-    "github": [
-      "spiralgenetics",
-      "spiral-genetics"
     ]
   },
   "together-software": {
@@ -6678,14 +6195,6 @@
       "MethodFi"
     ]
   },
-  "buildstream": {
-    "name": "BuildStream",
-    "batch": "Summer 2019",
-    "status": "Inactive",
-    "github": [
-      "buildstream"
-    ]
-  },
   "well-principled": {
     "name": "Well Principled",
     "batch": "Summer 2019",
@@ -6700,14 +6209,6 @@
     "status": "Active",
     "github": [
       "givelegacy"
-    ]
-  },
-  "mighty-health": {
-    "name": "Mighty Health",
-    "batch": "Summer 2019",
-    "status": "Inactive",
-    "github": [
-      "mightyhealth"
     ]
   },
   "juno-college-of-technology": {
@@ -6766,6 +6267,14 @@
       "actiondesk"
     ]
   },
+  "lucid-bots": {
+    "name": "Lucid Bots",
+    "batch": "Summer 2019",
+    "status": "Active",
+    "github": [
+      "Lucid-Drone-Technologies"
+    ]
+  },
   "trm-labs": {
     "name": "TRM Labs",
     "batch": "Summer 2019",
@@ -6820,22 +6329,6 @@
     "status": "Acquired",
     "github": [
       "Localitos"
-    ]
-  },
-  "taxproper": {
-    "name": "TaxProper",
-    "batch": "Summer 2019",
-    "status": "Acquired",
-    "github": [
-      "taxproper"
-    ]
-  },
-  "fynn": {
-    "name": "Fynn",
-    "batch": "Summer 2019",
-    "status": "Active",
-    "github": [
-      "wetradeup"
     ]
   },
   "zeta-surgical": {
@@ -6902,14 +6395,6 @@
       "rosebudai"
     ]
   },
-  "data-mechanics": {
-    "name": "Data Mechanics",
-    "batch": "Summer 2019",
-    "status": "Acquired",
-    "github": [
-      "datamechanics"
-    ]
-  },
   "microverse": {
     "name": "Microverse",
     "batch": "Summer 2019",
@@ -6965,22 +6450,6 @@
     "status": "Inactive",
     "github": [
       "helpnow24x7"
-    ]
-  },
-  "boost-biomes": {
-    "name": "Boost Biomes",
-    "batch": "Summer 2019",
-    "status": "Inactive",
-    "github": [
-      "boostbiomes"
-    ]
-  },
-  "tensil": {
-    "name": "Tensil",
-    "batch": "Summer 2019",
-    "status": "Inactive",
-    "github": [
-      "tensil-ai"
     ]
   },
   "loop-health": {
@@ -7120,6 +6589,14 @@
       "treble-ai"
     ]
   },
+  "coco-wallet": {
+    "name": "Coco Wallet",
+    "batch": "Summer 2019",
+    "status": "Active",
+    "github": [
+      "coco-mercado"
+    ]
+  },
   "deepnote": {
     "name": "Deepnote",
     "batch": "Summer 2019",
@@ -7250,14 +6727,6 @@
       "inaccord"
     ]
   },
-  "phonic": {
-    "name": "Phonic",
-    "batch": "Winter 2020",
-    "status": "Acquired",
-    "github": [
-      "Phonic-AI"
-    ]
-  },
   "okay": {
     "name": "Okay",
     "batch": "Winter 2020",
@@ -7338,6 +6807,14 @@
       "segmed"
     ]
   },
+  "explo": {
+    "name": "Explo",
+    "batch": "Winter 2020",
+    "status": "Active",
+    "github": [
+      "trust-kaz"
+    ]
+  },
   "letterdrop": {
     "name": "Letterdrop",
     "batch": "Winter 2020",
@@ -7376,14 +6853,6 @@
     "status": "Active",
     "github": [
       "Brokrete"
-    ]
-  },
-  "jamiphy": {
-    "name": "Jamiphy",
-    "batch": "Winter 2020",
-    "status": "Inactive",
-    "github": [
-      "jamiphy"
     ]
   },
   "ditto": {
@@ -7498,6 +6967,14 @@
     "status": "Active",
     "github": [
       "farcast-corp"
+    ]
+  },
+  "benepass": {
+    "name": "Benepass",
+    "batch": "Winter 2020",
+    "status": "Active",
+    "github": [
+      "benepass"
     ]
   },
   "fly-io": {
@@ -7644,14 +7121,6 @@
     "status": "Active",
     "github": [
       "Modernbanc"
-    ]
-  },
-  "riot": {
-    "name": "Riot",
-    "batch": "Winter 2020",
-    "status": "Active",
-    "github": [
-      "tryriot"
     ]
   },
   "posthog": {
@@ -7820,7 +7289,7 @@
   "tajir": {
     "name": "Tajir",
     "batch": "Winter 2020",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "tajir-app"
     ]
@@ -7866,14 +7335,6 @@
     "status": "Acquired",
     "github": [
       "zynq-inc"
-    ]
-  },
-  "handl": {
-    "name": "Handl",
-    "batch": "Winter 2020",
-    "status": "Active",
-    "github": [
-      "dbrainio"
     ]
   },
   "nomic-bio": {
@@ -7989,14 +7450,6 @@
       "jet-admin"
     ]
   },
-  "carupi": {
-    "name": "CARUPI",
-    "batch": "Winter 2020",
-    "status": "Inactive",
-    "github": [
-      "carupi"
-    ]
-  },
   "reploy": {
     "name": "Reploy",
     "batch": "Summer 2020",
@@ -8011,14 +7464,6 @@
     "status": "Acquired",
     "github": [
       "PerchCredit"
-    ]
-  },
-  "jemi": {
-    "name": "Jemi",
-    "batch": "Summer 2020",
-    "status": "Acquired",
-    "github": [
-      "Jemi-Team"
     ]
   },
   "jitsu": {
@@ -8287,14 +7732,6 @@
       "speedscale"
     ]
   },
-  "swif-ai": {
-    "name": "Swif.ai",
-    "batch": "Summer 2020",
-    "status": "Active",
-    "github": [
-      "swifteaminc"
-    ]
-  },
   "humanloop": {
     "name": "Humanloop",
     "batch": "Summer 2020",
@@ -8497,14 +7934,6 @@
       "awtomic"
     ]
   },
-  "formal": {
-    "name": "Formal",
-    "batch": "Summer 2020",
-    "status": "Active",
-    "github": [
-      "formalco"
-    ]
-  },
   "laylo": {
     "name": "Laylo",
     "batch": "Summer 2020",
@@ -8687,7 +8116,7 @@
   "clau": {
     "name": "Clau",
     "batch": "Summer 2020",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "FlatDigital"
     ]
@@ -8732,28 +8161,12 @@
       "CapWayInc"
     ]
   },
-  "brevy": {
-    "name": "Brevy",
-    "batch": "Summer 2020",
-    "status": "Acquired",
-    "github": [
-      "BrevyHQ"
-    ]
-  },
   "webiny": {
     "name": "Webiny",
     "batch": "Winter 2021",
     "status": "Active",
     "github": [
       "webiny"
-    ]
-  },
-  "gonddo": {
-    "name": "Gonddo",
-    "batch": "Winter 2021",
-    "status": "Inactive",
-    "github": [
-      "gonddo"
     ]
   },
   "lovd": {
@@ -8775,7 +8188,7 @@
   "runway": {
     "name": "Runway",
     "batch": "Winter 2021",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "runway-org"
     ]
@@ -8911,28 +8324,12 @@
       "vogent"
     ]
   },
-  "slashauth": {
-    "name": "SlashAuth",
-    "batch": "Winter 2021",
-    "status": "Inactive",
-    "github": [
-      "slashauth"
-    ]
-  },
   "moichor": {
     "name": "Moichor",
     "batch": "Winter 2021",
     "status": "Active",
     "github": [
       "moichor"
-    ]
-  },
-  "queenly": {
-    "name": "Queenly",
-    "batch": "Winter 2021",
-    "status": "Inactive",
-    "github": [
-      "QueenlyEng"
     ]
   },
   "gerald-technologies-inc": {
@@ -8959,14 +8356,14 @@
       "curvenote",
       "curvenote-submit",
       "curvenote-themes",
-      "iooxa",
-      "curvenote-examples"
+      "curvenote-examples",
+      "iooxa"
     ]
   },
   "wyndly": {
     "name": "Wyndly",
     "batch": "Winter 2021",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "Wyndly"
     ]
@@ -9198,8 +8595,8 @@
       "dashlabsai-internal",
       "dashboardlabs",
       "dashlabsai-training",
-      "dashlabsai-external",
-      "dashlabsai"
+      "dashlabsai",
+      "dashlabsai-external"
     ]
   },
   "kodo": {
@@ -9386,14 +8783,6 @@
       "Sponsorfied"
     ]
   },
-  "opencode": {
-    "name": "OpenCode",
-    "batch": "Winter 2021",
-    "status": "Active",
-    "github": [
-      "opencode-agent"
-    ]
-  },
   "darrow": {
     "name": "Darrow",
     "batch": "Winter 2021",
@@ -9493,14 +8882,6 @@
     "status": "Active",
     "github": [
       "tint-ai"
-    ]
-  },
-  "finantier": {
-    "name": "Finantier",
-    "batch": "Winter 2021",
-    "status": "Inactive",
-    "github": [
-      "finantier"
     ]
   },
   "taste": {
@@ -9657,15 +9038,6 @@
       "ziina-co"
     ]
   },
-  "codeball": {
-    "name": "Codeball",
-    "batch": "Winter 2021",
-    "status": "Inactive",
-    "github": [
-      "sturdy-dev",
-      "codeballai"
-    ]
-  },
   "pagaloop": {
     "name": "Pagaloop",
     "batch": "Winter 2021",
@@ -9704,14 +9076,6 @@
     "status": "Inactive",
     "github": [
       "Dataherald"
-    ]
-  },
-  "galaxy": {
-    "name": "Galaxy",
-    "batch": "Winter 2021",
-    "status": "Inactive",
-    "github": [
-      "launchpointhq"
     ]
   },
   "alpas": {
@@ -9845,7 +9209,7 @@
   "hubuc": {
     "name": "HUBUC",
     "batch": "Winter 2021",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "hubuc"
     ]
@@ -10124,6 +9488,14 @@
       "hotgluexyz"
     ]
   },
+  "talus-bio": {
+    "name": "Talus Bio",
+    "batch": "Summer 2021",
+    "status": "Active",
+    "github": [
+      "TalusBio"
+    ]
+  },
   "legion-health": {
     "name": "Legion Health",
     "batch": "Summer 2021",
@@ -10268,6 +9640,14 @@
     "status": "Active",
     "github": [
       "front-page"
+    ]
+  },
+  "affogato-ai": {
+    "name": "Affogato AI",
+    "batch": "Summer 2021",
+    "status": "Active",
+    "github": [
+      "affogato-ai"
     ]
   },
   "koshex": {
@@ -10656,14 +10036,6 @@
       "Cloudanix"
     ]
   },
-  "digibuild": {
-    "name": "DigiBuild",
-    "batch": "Summer 2021",
-    "status": "Active",
-    "github": [
-      "DigiBuildOfficial"
-    ]
-  },
   "fluke": {
     "name": "fluke",
     "batch": "Summer 2021",
@@ -10720,20 +10092,20 @@
       "cloudthread"
     ]
   },
-  "hypercontext": {
-    "name": "Hypercontext",
-    "batch": "Summer 2021",
-    "status": "Inactive",
-    "github": [
-      "Hypercontext"
-    ]
-  },
   "lootrush": {
     "name": "LootRush",
     "batch": "Summer 2021",
     "status": "Active",
     "github": [
       "smelthq"
+    ]
+  },
+  "scispot-io": {
+    "name": "Scispot",
+    "batch": "Summer 2021",
+    "status": "Active",
+    "github": [
+      "scispot-repo"
     ]
   },
   "momo-medical": {
@@ -10793,20 +10165,20 @@
       "Genei-Ltd"
     ]
   },
-  "miniloop": {
-    "name": "Miniloop",
-    "batch": "Summer 2021",
-    "status": "Active",
-    "github": [
-      "miniloop-ai"
-    ]
-  },
   "arengu": {
     "name": "Arengu",
     "batch": "Summer 2021",
     "status": "Acquired",
     "github": [
       "arengu"
+    ]
+  },
+  "stardex": {
+    "name": "Stardex",
+    "batch": "Summer 2021",
+    "status": "Active",
+    "github": [
+      "dotshq"
     ]
   },
   "encuadrado": {
@@ -10878,7 +10250,8 @@
     "batch": "Summer 2021",
     "status": "Active",
     "github": [
-      "lernit-org"
+      "lernit-org",
+      "lapzo-data"
     ]
   },
   "harmonic-discovery": {
@@ -10916,7 +10289,7 @@
   "evidently-ai": {
     "name": "Evidently AI",
     "batch": "Summer 2021",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "evidentlyai"
     ]
@@ -10958,7 +10331,8 @@
     "batch": "Summer 2021",
     "status": "Active",
     "github": [
-      "alwaysmeticulous"
+      "alwaysmeticulous",
+      "meticulous-demo"
     ]
   },
   "akute-health": {
@@ -11060,7 +10434,7 @@
   "pillar": {
     "name": "Pillar",
     "batch": "Summer 2021",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "withpillar"
     ]
@@ -11264,14 +10638,6 @@
     "status": "Inactive",
     "github": [
       "SquireAI"
-    ]
-  },
-  "protego": {
-    "name": "Protego",
-    "batch": "Summer 2021",
-    "status": "Inactive",
-    "github": [
-      "ProtegoSolutions"
     ]
   },
   "evidence": {
@@ -11572,14 +10938,6 @@
       "Craniometrix"
     ]
   },
-  "cherry-recommends": {
-    "name": "Cherry Recommends",
-    "batch": "Winter 2022",
-    "status": "Inactive",
-    "github": [
-      "x-cherryai"
-    ]
-  },
   "sei-ai": {
     "name": "Sei AI",
     "batch": "Winter 2022",
@@ -11712,6 +11070,14 @@
       "upbanx"
     ]
   },
+  "fieldproxy": {
+    "name": "Fieldproxy",
+    "batch": "Winter 2022",
+    "status": "Active",
+    "github": [
+      "Fieldproxy"
+    ]
+  },
   "unlayer": {
     "name": "Unlayer",
     "batch": "Winter 2022",
@@ -11756,7 +11122,7 @@
   "cerebrium": {
     "name": "Cerebrium",
     "batch": "Winter 2022",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "CerebriumAI"
     ]
@@ -11780,7 +11146,7 @@
   "elementary": {
     "name": "Elementary",
     "batch": "Winter 2022",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "elementary-data"
     ]
@@ -11863,6 +11229,14 @@
     "status": "Active",
     "github": [
       "Reforged-Labs"
+    ]
+  },
+  "groundbox": {
+    "name": "Groundbox",
+    "batch": "Winter 2022",
+    "status": "Active",
+    "github": [
+      "Ground-box"
     ]
   },
   "flagright": {
@@ -11993,7 +11367,8 @@
     "batch": "Winter 2022",
     "status": "Active",
     "github": [
-      "WibondConnect"
+      "WibondConnect",
+      "wibond2"
     ]
   },
   "markaz-technologies": {
@@ -12110,19 +11485,12 @@
       "dojah-inc"
     ]
   },
-  "tendo": {
-    "name": "Tendo",
-    "batch": "Winter 2022",
-    "status": "Active",
-    "github": [
-      "Tendo-Technologies-Limited"
-    ]
-  },
   "sprites": {
     "name": "Sprites",
     "batch": "Winter 2022",
     "status": "Active",
     "github": [
+      "sprites-ai",
       "campfire-ai"
     ]
   },
@@ -12315,7 +11683,7 @@
   "shaped": {
     "name": "Shaped",
     "batch": "Winter 2022",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "shaped-ai"
     ]
@@ -12381,8 +11749,8 @@
     "batch": "Winter 2022",
     "status": "Inactive",
     "github": [
-      "marathon-edu",
-      "Marathon-Education"
+      "Marathon-Education",
+      "marathon-edu"
     ]
   },
   "finku": {
@@ -12442,14 +11810,6 @@
       "gravitl"
     ]
   },
-  "olympian-motors": {
-    "name": "Olympian Motors",
-    "batch": "Winter 2022",
-    "status": "Active",
-    "github": [
-      "Olympian-Motors"
-    ]
-  },
   "query-vary": {
     "name": "Query Vary",
     "batch": "Winter 2022",
@@ -12472,6 +11832,14 @@
     "status": "Active",
     "github": [
       "AirMyne"
+    ]
+  },
+  "pina-earth": {
+    "name": "Pina Earth",
+    "batch": "Winter 2022",
+    "status": "Acquired",
+    "github": [
+      "treely"
     ]
   },
   "korrai": {
@@ -12688,7 +12056,7 @@
   "stackup": {
     "name": "Stackup",
     "batch": "Summer 2022",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "stackup-wallet"
     ]
@@ -12734,6 +12102,14 @@
       "pasitoengineering"
     ]
   },
+  "blitz": {
+    "name": "Blitz",
+    "batch": "Summer 2022",
+    "status": "Active",
+    "github": [
+      "blitzgraph"
+    ]
+  },
   "cerrion": {
     "name": "Cerrion",
     "batch": "Summer 2022",
@@ -12761,7 +12137,7 @@
   "dr-treat": {
     "name": "Dr. Treat",
     "batch": "Summer 2022",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "DrTreat"
     ]
@@ -12811,8 +12187,7 @@
     "batch": "Summer 2022",
     "status": "Active",
     "github": [
-      "codecrafters-io",
-      "cc-code-examples"
+      "codecrafters-io"
     ]
   },
   "activepieces": {
@@ -12895,18 +12270,10 @@
       "unifyai"
     ]
   },
-  "slauth-io": {
-    "name": "Slauth.io",
-    "batch": "Summer 2022",
-    "status": "Inactive",
-    "github": [
-      "slauth-io"
-    ]
-  },
   "mistle": {
     "name": "Mistle",
     "batch": "Summer 2022",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "mistlehq"
     ]
@@ -13024,6 +12391,14 @@
       "ask-fini"
     ]
   },
+  "cobbery": {
+    "name": "Cobbery",
+    "batch": "Summer 2022",
+    "status": "Active",
+    "github": [
+      "CobberyInc"
+    ]
+  },
   "grai": {
     "name": "Grai",
     "batch": "Summer 2022",
@@ -13051,7 +12426,7 @@
   "unthread": {
     "name": "Unthread",
     "batch": "Summer 2022",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "unthread-io"
     ]
@@ -13091,7 +12466,7 @@
   "relate": {
     "name": "Relate",
     "batch": "Summer 2022",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "relateso"
     ]
@@ -13134,14 +12509,6 @@
     "status": "Active",
     "github": [
       "levers-inc"
-    ]
-  },
-  "jasmine-energy": {
-    "name": "Jasmine Energy",
-    "batch": "Summer 2022",
-    "status": "Inactive",
-    "github": [
-      "Jasmine-Energy"
     ]
   },
   "almond": {
@@ -13499,22 +12866,14 @@
       "edgebitio"
     ]
   },
-  "cakework": {
-    "name": "Cakework",
-    "batch": "Winter 2023",
-    "status": "Inactive",
-    "github": [
-      "usecakework"
-    ]
-  },
   "omnistrate": {
     "name": "Omnistrate",
     "batch": "Winter 2023",
     "status": "Active",
     "github": [
       "omnistrate",
-      "omnistrate-community",
-      "omnistrate-oss"
+      "omnistrate-oss",
+      "omnistrate-community"
     ]
   },
   "launchflow": {
@@ -13582,6 +12941,14 @@
       "CosineAI"
     ]
   },
+  "alloy": {
+    "name": "Alloy",
+    "batch": "Winter 2023",
+    "status": "Active",
+    "github": [
+      "alloyhq"
+    ]
+  },
   "bujeti": {
     "name": "Bujeti",
     "batch": "Winter 2023",
@@ -13622,12 +12989,12 @@
       "FrigadeHQ"
     ]
   },
-  "suger": {
-    "name": "Suger",
+  "fours": {
+    "name": "Fours",
     "batch": "Winter 2023",
     "status": "Active",
     "github": [
-      "sugercloud"
+      "sugerio"
     ]
   },
   "dream3d": {
@@ -13660,6 +13027,14 @@
     "status": "Active",
     "github": [
       "extend-hq"
+    ]
+  },
+  "floworks": {
+    "name": "Floworks",
+    "batch": "Winter 2023",
+    "status": "Active",
+    "github": [
+      "FloworksTeam"
     ]
   },
   "relace": {
@@ -13717,6 +13092,14 @@
     "status": "Acquired",
     "github": [
       "Booth-AI"
+    ]
+  },
+  "truewind": {
+    "name": "Truewind",
+    "batch": "Winter 2023",
+    "status": "Active",
+    "github": [
+      "truewind-ai"
     ]
   },
   "tableflow": {
@@ -13949,8 +13332,16 @@
     "batch": "Winter 2023",
     "status": "Acquired",
     "github": [
-      "muffin-data",
-      "muffindata"
+      "muffindata",
+      "muffin-data"
+    ]
+  },
+  "pylon-2": {
+    "name": "Pylon",
+    "batch": "Winter 2023",
+    "status": "Active",
+    "github": [
+      "pylon-labs"
     ]
   },
   "clad": {
@@ -14031,14 +13422,6 @@
     "status": "Active",
     "github": [
       "CommonPaper"
-    ]
-  },
-  "openint": {
-    "name": "OpenInt",
-    "batch": "Winter 2023",
-    "status": "Acquired",
-    "github": [
-      "openintegrations"
     ]
   },
   "decohere": {
@@ -14130,6 +13513,14 @@
       "highlight"
     ]
   },
+  "verata": {
+    "name": "Verata",
+    "batch": "Winter 2023",
+    "status": "Active",
+    "github": [
+      "aiFlow-Inc"
+    ]
+  },
   "metal": {
     "name": "Metal",
     "batch": "Winter 2023",
@@ -14195,14 +13586,6 @@
       "SpecCheck"
     ]
   },
-  "moonrepo": {
-    "name": "moonrepo",
-    "batch": "Winter 2023",
-    "status": "Inactive",
-    "github": [
-      "moonrepo"
-    ]
-  },
   "yuma-ai": {
     "name": "Yuma AI",
     "batch": "Winter 2023",
@@ -14250,14 +13633,6 @@
     "status": "Active",
     "github": [
       "kino-ai"
-    ]
-  },
-  "reworkd": {
-    "name": "Reworkd",
-    "batch": "Summer 2023",
-    "status": "Active",
-    "github": [
-      "reworkd"
     ]
   },
   "nectar": {
@@ -14335,7 +13710,7 @@
   "sweetspot": {
     "name": "Sweetspot",
     "batch": "Summer 2023",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "sweetspot-ai"
     ]
@@ -14354,6 +13729,14 @@
     "status": "Active",
     "github": [
       "pointhound-eng"
+    ]
+  },
+  "readily": {
+    "name": "Readily",
+    "batch": "Summer 2023",
+    "status": "Active",
+    "github": [
+      "pandan-ai"
     ]
   },
   "zelos-cloud": {
@@ -14500,14 +13883,6 @@
       "Outset-AI"
     ]
   },
-  "hegel-ai": {
-    "name": "Hegel AI",
-    "batch": "Summer 2023",
-    "status": "Active",
-    "github": [
-      "hegelai"
-    ]
-  },
   "shasta-health": {
     "name": "Shasta Health",
     "batch": "Summer 2023",
@@ -14586,14 +13961,6 @@
     "status": "Active",
     "github": [
       "HarnessRouter"
-    ]
-  },
-  "sidenote": {
-    "name": "Sidenote",
-    "batch": "Summer 2023",
-    "status": "Inactive",
-    "github": [
-      "SideNoteAI"
     ]
   },
   "refine": {
@@ -14762,14 +14129,6 @@
     "status": "Inactive",
     "github": [
       "VangoAI"
-    ]
-  },
-  "sola": {
-    "name": "Sola",
-    "batch": "Summer 2023",
-    "status": "Active",
-    "github": [
-      "Sola-Solutions"
     ]
   },
   "safetykit": {
@@ -14956,7 +14315,7 @@
   "webhound": {
     "name": "Webhound",
     "batch": "Summer 2023",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "WebhoundAI"
     ]
@@ -15105,8 +14464,7 @@
     "batch": "Summer 2023",
     "status": "Acquired",
     "github": [
-      "OpenPipe",
-      "open-pipe"
+      "OpenPipe"
     ]
   },
   "legora": {
@@ -15115,6 +14473,14 @@
     "status": "Active",
     "github": [
       "legora-oss"
+    ]
+  },
+  "ego": {
+    "name": "ego",
+    "batch": "Winter 2024",
+    "status": "Active",
+    "github": [
+      "egotv"
     ]
   },
   "stitch-technologies": {
@@ -15240,14 +14606,6 @@
       "arini-ai"
     ]
   },
-  "roe": {
-    "name": "ROE",
-    "batch": "Winter 2024",
-    "status": "Active",
-    "github": [
-      "roe-ai"
-    ]
-  },
   "suretynow": {
     "name": "SuretyNow",
     "batch": "Winter 2024",
@@ -15305,14 +14663,6 @@
       "CloudCruise"
     ]
   },
-  "celest": {
-    "name": "Celest",
-    "batch": "Winter 2024",
-    "status": "Inactive",
-    "github": [
-      "celest-dev"
-    ]
-  },
   "respan": {
     "name": "Respan",
     "batch": "Winter 2024",
@@ -15349,7 +14699,7 @@
   "decipher-ai": {
     "name": "Decipher AI",
     "batch": "Winter 2024",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "decipherai"
     ]
@@ -15360,14 +14710,6 @@
     "status": "Active",
     "github": [
       "clarion-health"
-    ]
-  },
-  "gloglo": {
-    "name": "GloGlo",
-    "batch": "Winter 2024",
-    "status": "Active",
-    "github": [
-      "gloglolabs"
     ]
   },
   "infinity": {
@@ -15426,6 +14768,14 @@
       "ellipsis-dev"
     ]
   },
+  "draftaid": {
+    "name": "Draftaid",
+    "batch": "Winter 2024",
+    "status": "Active",
+    "github": [
+      "draftaid-inc"
+    ]
+  },
   "codeant-ai": {
     "name": "CodeAnt AI",
     "batch": "Winter 2024",
@@ -15442,12 +14792,12 @@
       "superagent-ai"
     ]
   },
-  "toma": {
-    "name": "Toma",
+  "tensorfuse": {
+    "name": "Tensorfuse",
     "batch": "Winter 2024",
     "status": "Active",
     "github": [
-      "toma"
+      "tensorfuse"
     ]
   },
   "elodin": {
@@ -15546,6 +14896,14 @@
       "BrainbaseHQ"
     ]
   },
+  "triply": {
+    "name": "Triply",
+    "batch": "Winter 2024",
+    "status": "Active",
+    "github": [
+      "Tripitaca-Inc"
+    ]
+  },
   "zep-ai": {
     "name": "Zep AI",
     "batch": "Winter 2024",
@@ -15598,7 +14956,7 @@
   "vista-power": {
     "name": "Vista Power",
     "batch": "Winter 2024",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "vistapower"
     ]
@@ -15861,14 +15219,6 @@
       "video-gen"
     ]
   },
-  "wordware": {
-    "name": "Wordware",
-    "batch": "Summer 2024",
-    "status": "Active",
-    "github": [
-      "wordware-ai"
-    ]
-  },
   "sorcerer": {
     "name": "Sorcerer",
     "batch": "Summer 2024",
@@ -15924,14 +15274,6 @@
     "github": [
       "proxis-dev",
       "Proxis-Engineering"
-    ]
-  },
-  "storia-ai": {
-    "name": "Storia AI",
-    "batch": "Summer 2024",
-    "status": "Active",
-    "github": [
-      "Storia-AI"
     ]
   },
   "ares-industries": {
@@ -16145,14 +15487,6 @@
       "winfunc"
     ]
   },
-  "opslane": {
-    "name": "Opslane",
-    "batch": "Summer 2024",
-    "status": "Active",
-    "github": [
-      "opslane"
-    ]
-  },
   "stempad": {
     "name": "Stempad",
     "batch": "Summer 2024",
@@ -16215,14 +15549,6 @@
     "status": "Active",
     "github": [
       "palmier-io"
-    ]
-  },
-  "youshift": {
-    "name": "YouShift",
-    "batch": "Winter 2025",
-    "status": "Active",
-    "github": [
-      "YouShift"
     ]
   },
   "helium": {
@@ -16321,6 +15647,14 @@
       "Elayne-Platform"
     ]
   },
+  "oway": {
+    "name": "Oway",
+    "batch": "Summer 2024",
+    "status": "Active",
+    "github": [
+      "Oway-Inc"
+    ]
+  },
   "bucket-robotics": {
     "name": "Bucket Robotics",
     "batch": "Summer 2024",
@@ -16372,7 +15706,7 @@
   "anglera": {
     "name": "Anglera",
     "batch": "Summer 2024",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "Anglera"
     ]
@@ -16594,14 +15928,6 @@
       "ctgt-ai"
     ]
   },
-  "keye": {
-    "name": "Keye",
-    "batch": "Fall 2024",
-    "status": "Active",
-    "github": [
-      "KeyeOrganization"
-    ]
-  },
   "luthor": {
     "name": "Luthor",
     "batch": "Fall 2024",
@@ -16650,6 +15976,14 @@
       "vly-ai"
     ]
   },
+  "moonshine": {
+    "name": "Moonshine",
+    "batch": "Fall 2024",
+    "status": "Active",
+    "github": [
+      "distillmoonshine"
+    ]
+  },
   "dexter": {
     "name": "Dexter",
     "batch": "Fall 2024",
@@ -16690,6 +16024,14 @@
     "status": "Active",
     "github": [
       "consusindustries"
+    ]
+  },
+  "capy": {
+    "name": "Capy",
+    "batch": "Fall 2024",
+    "status": "Active",
+    "github": [
+      "Scrapybara"
     ]
   },
   "innate": {
@@ -16748,6 +16090,14 @@
       "ryvn-technologies"
     ]
   },
+  "synth-3": {
+    "name": "Synth",
+    "batch": "Fall 2024",
+    "status": "Active",
+    "github": [
+      "synth-laboratories"
+    ]
+  },
   "quantstruct": {
     "name": "Quantstruct",
     "batch": "Winter 2025",
@@ -16797,7 +16147,7 @@
     ]
   },
   "subimage": {
-    "name": "SubImage",
+    "name": "Subimage",
     "batch": "Winter 2025",
     "status": "Active",
     "github": [
@@ -16812,20 +16162,12 @@
       "steinmetz-engineering"
     ]
   },
-  "stamp": {
-    "name": "Stamp",
+  "agentjam": {
+    "name": "AgentJam",
     "batch": "Winter 2025",
     "status": "Active",
     "github": [
-      "StampMail"
-    ]
-  },
-  "awen": {
-    "name": "awen",
-    "batch": "Winter 2025",
-    "status": "Active",
-    "github": [
-      "awenapp"
+      "AgentJams"
     ]
   },
   "karoo": {
@@ -16894,6 +16236,22 @@
       "Rocketable"
     ]
   },
+  "a1base": {
+    "name": "A1Base",
+    "batch": "Winter 2025",
+    "status": "Active",
+    "github": [
+      "a1baseai"
+    ]
+  },
+  "elip-ai": {
+    "name": "Elip AI",
+    "batch": "Winter 2025",
+    "status": "Active",
+    "github": [
+      "tryTejasAI"
+    ]
+  },
   "weave-3": {
     "name": "Weave",
     "batch": "Winter 2025",
@@ -16932,14 +16290,6 @@
     "status": "Acquired",
     "github": [
       "zeroentropy-ai"
-    ]
-  },
-  "cifrato": {
-    "name": "Cifrato",
-    "batch": "Winter 2025",
-    "status": "Active",
-    "github": [
-      "Cifrato"
     ]
   },
   "osmosis": {
@@ -17014,14 +16364,6 @@
       "pickle-com"
     ]
   },
-  "bindwell": {
-    "name": "Bindwell",
-    "batch": "Winter 2025",
-    "status": "Active",
-    "github": [
-      "Bindwell"
-    ]
-  },
   "stillwind": {
     "name": "Stillwind",
     "batch": "Winter 2025",
@@ -17049,7 +16391,7 @@
   "athenahq": {
     "name": "AthenaHQ",
     "batch": "Winter 2025",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "AY-AY-AY-AY"
     ]
@@ -17127,18 +16469,10 @@
       "forge-automation"
     ]
   },
-  "wildcard": {
-    "name": "Wildcard",
-    "batch": "Winter 2025",
-    "status": "Active",
-    "github": [
-      "Wildcard-Official"
-    ]
-  },
   "woz": {
     "name": "Woz",
     "batch": "Winter 2025",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "WithWoz",
       "wozcode"
@@ -17224,14 +16558,6 @@
       "artilai"
     ]
   },
-  "ambral": {
-    "name": "Ambral",
-    "batch": "Summer 2025",
-    "status": "Active",
-    "github": [
-      "AmbralAI"
-    ]
-  },
   "blindpay": {
     "name": "BlindPay",
     "batch": "Winter 2025",
@@ -17307,7 +16633,7 @@
   "cubic": {
     "name": "cubic",
     "batch": "Spring 2025",
-    "status": "Active",
+    "status": "Acquired",
     "github": [
       "mrge-io"
     ]
@@ -17650,20 +16976,20 @@
       "cashew-labs"
     ]
   },
+  "bramante": {
+    "name": "Bramante",
+    "batch": "Spring 2025",
+    "status": "Active",
+    "github": [
+      "bramantebio"
+    ]
+  },
   "valuemate": {
     "name": "ValueMate",
     "batch": "Spring 2025",
     "status": "Active",
     "github": [
       "ValueMate-AI"
-    ]
-  },
-  "orchid-ai": {
-    "name": "Orchid",
-    "batch": "Spring 2025",
-    "status": "Active",
-    "github": [
-      "Mail-0"
     ]
   },
   "hemut": {
@@ -17836,8 +17162,8 @@
       "dedalus-labs"
     ]
   },
-  "traceroot-ai": {
-    "name": "TraceRoot.AI",
+  "traceroot": {
+    "name": "traceroot",
     "batch": "Summer 2025",
     "status": "Active",
     "github": [
@@ -17849,7 +17175,7 @@
     "batch": "Summer 2025",
     "status": "Active",
     "github": [
-      "verne-labs-ai"
+      "vernerobotics"
     ]
   },
   "datafruit": {
@@ -17874,15 +17200,6 @@
     "status": "Active",
     "github": [
       "BitrigApp"
-    ]
-  },
-  "design-arena": {
-    "name": "Design Arena",
-    "batch": "Summer 2025",
-    "status": "Active",
-    "github": [
-      "Design-Arena-Gens",
-      "Design-Arena"
     ]
   },
   "wafer": {
@@ -17922,7 +17239,8 @@
     "batch": "Summer 2025",
     "status": "Active",
     "github": [
-      "OnDeckFisheriesAI"
+      "OnDeckFisheriesAI",
+      "OnDeckAI"
     ]
   },
   "frizzle": {
@@ -18011,6 +17329,14 @@
     "status": "Active",
     "github": [
       "embedder-dev"
+    ]
+  },
+  "epicenter": {
+    "name": "Epicenter",
+    "batch": "Summer 2025",
+    "status": "Active",
+    "github": [
+      "EpicenterHQ"
     ]
   },
   "channel3": {
@@ -18109,6 +17435,14 @@
     "status": "Active",
     "github": [
       "alturio"
+    ]
+  },
+  "jevonian": {
+    "name": "Jevonian",
+    "batch": "Summer 2025",
+    "status": "Active",
+    "github": [
+      "jevonian"
     ]
   },
   "f4-industries": {
@@ -18296,6 +17630,14 @@
       "trylapis"
     ]
   },
+  "aircaps-ai": {
+    "name": "AirCaps AI",
+    "batch": "Fall 2025",
+    "status": "Active",
+    "github": [
+      "aircaps"
+    ]
+  },
   "uplane": {
     "name": "Uplane",
     "batch": "Fall 2025",
@@ -18381,8 +17723,7 @@
     "batch": "Fall 2025",
     "status": "Active",
     "github": [
-      "verialabs",
-      "veria-labs"
+      "verialabs"
     ]
   },
   "velum-labs": {
@@ -18391,14 +17732,6 @@
     "status": "Active",
     "github": [
       "velum-labs"
-    ]
-  },
-  "cranston-ai": {
-    "name": "Cranston AI",
-    "batch": "Fall 2025",
-    "status": "Active",
-    "github": [
-      "cranston-ai"
     ]
   },
   "hypercubic": {
@@ -18433,14 +17766,6 @@
       "SembleAI"
     ]
   },
-  "lakonia": {
-    "name": "Lakonia",
-    "batch": "Fall 2025",
-    "status": "Active",
-    "github": [
-      "Lakonia-Technologies"
-    ]
-  },
   "alder": {
     "name": "Alder",
     "batch": "Fall 2025",
@@ -18473,6 +17798,7 @@
       "multifactor",
       "multifactor-apps",
       "multifactor-products",
+      "multifactor-research",
       "multifactor-platform"
     ]
   },
@@ -18482,14 +17808,6 @@
     "status": "Active",
     "github": [
       "KestrelAI"
-    ]
-  },
-  "tensr": {
-    "name": "Tensr",
-    "batch": "Summer 2026",
-    "status": "Active",
-    "github": [
-      "tensr-labs"
     ]
   },
   "agentic-fabriq": {
@@ -18532,12 +17850,20 @@
       "Getlexi"
     ]
   },
-  "darwin": {
-    "name": "Darwin",
+  "darwin-robotics": {
+    "name": "Darwin Robotics",
     "batch": "Fall 2025",
     "status": "Active",
     "github": [
       "Darwin-Robotics-Inc"
+    ]
+  },
+  "radiusbrowser": {
+    "name": "Radius",
+    "batch": "Fall 2025",
+    "status": "Active",
+    "github": [
+      "sandbox-technologies"
     ]
   },
   "cortex-ai": {
@@ -18588,6 +17914,14 @@
       "Zalos-io"
     ]
   },
+  "specific": {
+    "name": "Specific",
+    "batch": "Fall 2025",
+    "status": "Active",
+    "github": [
+      "specific-dev"
+    ]
+  },
   "automax-ai": {
     "name": "Automax.ai",
     "batch": "Fall 2025",
@@ -18612,12 +17946,28 @@
       "metorial"
     ]
   },
+  "teaflask": {
+    "name": "Teaflask",
+    "batch": "Spring 2026",
+    "status": "Active",
+    "github": [
+      "teaflask"
+    ]
+  },
   "karumi": {
     "name": "Karumi",
     "batch": "Fall 2025",
     "status": "Active",
     "github": [
       "karumi-inc"
+    ]
+  },
+  "efficient-computation-inc": {
+    "name": "Efficient Computation Inc.",
+    "batch": "Fall 2025",
+    "status": "Active",
+    "github": [
+      "efficientcomputation"
     ]
   },
   "uselemma": {
@@ -18666,6 +18016,14 @@
     "status": "Active",
     "github": [
       "miniswap-gg"
+    ]
+  },
+  "freeport-markets": {
+    "name": "Freeport Markets",
+    "batch": "Fall 2025",
+    "status": "Active",
+    "github": [
+      "FreeportMarkets"
     ]
   },
   "the-hog": {
@@ -18721,7 +18079,8 @@
     "batch": "Fall 2025",
     "status": "Active",
     "github": [
-      "Fastshot-ai"
+      "Fastshot-ai",
+      "fastshot-inc"
     ]
   },
   "markit": {
@@ -18922,7 +18281,8 @@
     "batch": "Winter 2026",
     "status": "Active",
     "github": [
-      "Cumulus-Compute-Labs"
+      "Cumulus-Compute-Labs",
+      "CumulusLabsIO"
     ]
   },
   "zatanna": {
@@ -18963,14 +18323,6 @@
     "status": "Active",
     "github": [
       "eigenpal"
-    ]
-  },
-  "sparkles": {
-    "name": "Sparkles",
-    "batch": "Winter 2026",
-    "status": "Active",
-    "github": [
-      "sparklesdotdev"
     ]
   },
   "orthogonal": {
@@ -19037,6 +18389,14 @@
       "Overshoot-ai"
     ]
   },
+  "laurence": {
+    "name": "Laurence",
+    "batch": "Winter 2026",
+    "status": "Active",
+    "github": [
+      "Laurence-AI"
+    ]
+  },
   "parameter": {
     "name": "Parameter",
     "batch": "Winter 2026",
@@ -19051,6 +18411,14 @@
     "status": "Active",
     "github": [
       "paxhistoria"
+    ]
+  },
+  "cardboard": {
+    "name": "Cardboard",
+    "batch": "Winter 2026",
+    "status": "Active",
+    "github": [
+      "Cardboard-Inc"
     ]
   },
   "jinba": {
@@ -19156,7 +18524,16 @@
     "batch": "Spring 2026",
     "status": "Active",
     "github": [
-      "sazabi"
+      "sazabi",
+      "sazabi-playground"
+    ]
+  },
+  "constellation-space": {
+    "name": "Constellation Space",
+    "batch": "Winter 2026",
+    "status": "Active",
+    "github": [
+      "constellationhq"
     ]
   },
   "bubble-lab": {
@@ -19165,14 +18542,6 @@
     "status": "Active",
     "github": [
       "bubblelabai"
-    ]
-  },
-  "superset": {
-    "name": "Superset",
-    "batch": "Spring 2026",
-    "status": "Active",
-    "github": [
-      "superset-sh"
     ]
   },
   "servo7": {
@@ -19239,12 +18608,12 @@
       "Atlia-Code"
     ]
   },
-  "talking-computers": {
-    "name": "Talking Computers",
-    "batch": "Winter 2026",
+  "tsenta": {
+    "name": "Tsenta",
+    "batch": "Summer 2026",
     "status": "Active",
     "github": [
-      "TalkingComputers"
+      "tsenta"
     ]
   },
   "vela": {
@@ -19263,12 +18632,28 @@
       "voygr-tech"
     ]
   },
+  "tensortest": {
+    "name": "TensorTest",
+    "batch": "Winter 2026",
+    "status": "Active",
+    "github": [
+      "ritivel"
+    ]
+  },
   "origami-robotics": {
     "name": "Origami Robotics",
     "batch": "Winter 2026",
     "status": "Active",
     "github": [
       "Origami-Robotics-Lab"
+    ]
+  },
+  "fixture": {
+    "name": "Fixture",
+    "batch": "Winter 2026",
+    "status": "Active",
+    "github": [
+      "fixture-inc"
     ]
   },
   "rainbrand": {
@@ -19303,6 +18688,14 @@
       "databuddy-analytics"
     ]
   },
+  "vespin": {
+    "name": "Vespin",
+    "batch": "Spring 2026",
+    "status": "Active",
+    "github": [
+      "ReviewStage"
+    ]
+  },
   "totalis": {
     "name": "Totalis",
     "batch": "Spring 2026",
@@ -19317,14 +18710,6 @@
     "status": "Active",
     "github": [
       "replicas-group"
-    ]
-  },
-  "chert": {
-    "name": "Chert",
-    "batch": "Spring 2026",
-    "status": "Active",
-    "github": [
-      "cherthq"
     ]
   },
   "nine-fives": {
@@ -19349,14 +18734,6 @@
     "status": "Active",
     "github": [
       "the-company-company"
-    ]
-  },
-  "limrun": {
-    "name": "Limrun",
-    "batch": "Spring 2026",
-    "status": "Active",
-    "github": [
-      "limrun-inc"
     ]
   },
   "superlog": {
@@ -19391,20 +18768,28 @@
       "elyrasystems"
     ]
   },
+  "hevn-inc": {
+    "name": "HEVN, inc",
+    "batch": "Spring 2026",
+    "status": "Active",
+    "github": [
+      "hevn-inc"
+    ]
+  },
+  "baymachines": {
+    "name": "BAYMACHINES",
+    "batch": "Spring 2026",
+    "status": "Active",
+    "github": [
+      "Baymachines"
+    ]
+  },
   "madrone": {
     "name": "Madrone",
     "batch": "Spring 2026",
     "status": "Active",
     "github": [
       "madrone-cool"
-    ]
-  },
-  "standout": {
-    "name": "Standout",
-    "batch": "Spring 2026",
-    "status": "Active",
-    "github": [
-      "Standout-Work"
     ]
   },
   "userlens": {
@@ -19455,12 +18840,28 @@
       "ServioAI"
     ]
   },
+  "kimpton": {
+    "name": "Kimpton",
+    "batch": "Spring 2026",
+    "status": "Active",
+    "github": [
+      "kimpton-ai"
+    ]
+  },
   "lamina-labs": {
     "name": "Lamina Labs",
     "batch": "Spring 2026",
     "status": "Active",
     "github": [
       "LaminaAI"
+    ]
+  },
+  "lab0": {
+    "name": "Lab0",
+    "batch": "Spring 2026",
+    "status": "Active",
+    "github": [
+      "lab0-ai"
     ]
   },
   "gojiberry-ai": {
@@ -19470,14 +18871,6 @@
     "github": [
       "Gojiberry-ai",
       "gojiberryai"
-    ]
-  },
-  "paper-star": {
-    "name": "Paper Star",
-    "batch": "Spring 2026",
-    "status": "Active",
-    "github": [
-      "bypaperstar"
     ]
   },
   "ontora": {
@@ -19502,6 +18895,14 @@
     "status": "Active",
     "github": [
       "keyframelabs"
+    ]
+  },
+  "agi-deployment-company": {
+    "name": "AGI Deployment Company",
+    "batch": "Spring 2026",
+    "status": "Active",
+    "github": [
+      "agidc"
     ]
   },
   "complir": {
@@ -19545,20 +18946,28 @@
       "laminar-run"
     ]
   },
-  "reason-machines": {
-    "name": "Reason Machines",
+  "decuff": {
+    "name": "decuff",
     "batch": "Spring 2026",
+    "status": "Active",
+    "github": [
+      "decuff"
+    ]
+  },
+  "tdaycom": {
+    "name": "tday.com",
+    "batch": "Spring 2026",
+    "status": "Active",
+    "github": [
+      "tday-com"
+    ]
+  },
+  "reason": {
+    "name": "Reason",
+    "batch": "Fall 2026",
     "status": "Active",
     "github": [
       "reason-machines"
-    ]
-  },
-  "aseon-labs": {
-    "name": "Aseon Labs",
-    "batch": "Spring 2026",
-    "status": "Active",
-    "github": [
-      "Aseon-Labs"
     ]
   },
   "chronicle-labs": {
@@ -19585,24 +18994,24 @@
       "MemoryStore"
     ]
   },
-  "testerarmy": {
-    "name": "TesterArmy",
+  "e2e": {
+    "name": "e2e",
     "batch": "Spring 2026",
     "status": "Active",
     "github": [
-      "tester-army"
+      "e2e-inc"
     ]
   },
   "mentlio": {
     "name": "Mentlio",
     "batch": "Summer 2026",
-    "status": "Active",
+    "status": "Inactive",
     "github": [
       "Mentlio"
     ]
   },
-  "general-aviation": {
-    "name": "General Aviation",
+  "general-aviation-company": {
+    "name": "General Aviation Company",
     "batch": "Spring 2026",
     "status": "Active",
     "github": [
@@ -19681,28 +19090,20 @@
       "Klaimee"
     ]
   },
-  "kugelaudio": {
-    "name": "KugelAudio",
-    "batch": "Spring 2026",
-    "status": "Active",
-    "github": [
-      "Kugelaudio"
-    ]
-  },
-  "insforge-instacloud": {
-    "name": "InsForge (InstaCloud)",
-    "batch": "Spring 2026",
-    "status": "Active",
-    "github": [
-      "InsForge"
-    ]
-  },
   "enjamb-labs": {
     "name": "Enjamb Labs",
     "batch": "Spring 2026",
     "status": "Active",
     "github": [
       "Enjamb"
+    ]
+  },
+  "wakeshift": {
+    "name": "Wakeshift",
+    "batch": "Spring 2026",
+    "status": "Active",
+    "github": [
+      "wakeshift"
     ]
   },
   "rekursivai": {
@@ -19721,12 +19122,36 @@
       "CohesionPlatform"
     ]
   },
+  "rindler": {
+    "name": "Rindler",
+    "batch": "Summer 2026",
+    "status": "Active",
+    "github": [
+      "rindler-ai"
+    ]
+  },
   "gbrain": {
     "name": "GBrain",
     "batch": "Spring 2026",
     "status": "Active",
     "github": [
       "gbrainio"
+    ]
+  },
+  "edgerun": {
+    "name": "Edgerun",
+    "batch": "Summer 2026",
+    "status": "Active",
+    "github": [
+      "Edgerun-Industries"
+    ]
+  },
+  "rightnow": {
+    "name": "RightNow",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "RightNow-AI"
     ]
   },
   "gitcafe": {
@@ -19809,6 +19234,14 @@
       "prized-dev"
     ]
   },
+  "speko": {
+    "name": "Speko",
+    "batch": "Summer 2026",
+    "status": "Active",
+    "github": [
+      "SpekoAI"
+    ]
+  },
   "gutgutgoose": {
     "name": "Gutgutgoose",
     "batch": "Summer 2026",
@@ -19833,12 +19266,20 @@
       "RealPact"
     ]
   },
-  "dialogus": {
-    "name": "Dialogus",
+  "evident-machines": {
+    "name": "Evident Machines",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "Evident-Machines"
+    ]
+  },
+  "riften": {
+    "name": "Riften",
     "batch": "Summer 2026",
     "status": "Active",
     "github": [
-      "rikomx"
+      "riften-ai"
     ]
   },
   "stoa": {
@@ -19854,7 +19295,8 @@
     "batch": "Summer 2026",
     "status": "Active",
     "github": [
-      "Glen-Web-App"
+      "Glen-Web-App",
+      "tryglen"
     ]
   },
   "contextdev": {
@@ -19889,20 +19331,20 @@
       "Zaplar-AB"
     ]
   },
-  "alkera-ai": {
-    "name": "Alkera AI",
+  "screenpipe": {
+    "name": "screenpipe",
     "batch": "Summer 2026",
     "status": "Active",
     "github": [
-      "AlkeraAI"
+      "screenpipe"
     ]
   },
-  "definite": {
-    "name": "Definite",
+  "alkera-ai": {
+    "name": "Alkera AI",
     "batch": "Fall 2026",
     "status": "Active",
     "github": [
-      "UseDefinite"
+      "AlkeraAI"
     ]
   },
   "tarifflo-inc": {
@@ -19937,12 +19379,36 @@
       "Agency-Tool-Company"
     ]
   },
+  "snowstone": {
+    "name": "Snowstone",
+    "batch": "Summer 2026",
+    "status": "Active",
+    "github": [
+      "Cerenovus"
+    ]
+  },
+  "peer": {
+    "name": "Peer",
+    "batch": "Summer 2026",
+    "status": "Active",
+    "github": [
+      "PeerFreight"
+    ]
+  },
   "talentpluto": {
     "name": "Pluto",
     "batch": "Summer 2026",
     "status": "Active",
     "github": [
       "talentpluto"
+    ]
+  },
+  "machine0": {
+    "name": "machine0",
+    "batch": "Summer 2026",
+    "status": "Active",
+    "github": [
+      "machine0-io"
     ]
   },
   "graphify-labs": {
@@ -20009,6 +19475,14 @@
       "LucaIQ"
     ]
   },
+  "pacific": {
+    "name": "Pacific",
+    "batch": "Summer 2026",
+    "status": "Active",
+    "github": [
+      "pacificmachines"
+    ]
+  },
   "ronanrx-inc": {
     "name": "RonanRx Inc.",
     "batch": "Summer 2026",
@@ -20023,14 +19497,6 @@
     "status": "Active",
     "github": [
       "marengox"
-    ]
-  },
-  "lumeria": {
-    "name": "Lumeria",
-    "batch": "Summer 2026",
-    "status": "Active",
-    "github": [
-      "lumeria-labs"
     ]
   },
   "cosmic-robotics": {
@@ -20049,12 +19515,28 @@
       "inkbox-ai"
     ]
   },
+  "provenmetal": {
+    "name": "ProvenMetal",
+    "batch": "Summer 2026",
+    "status": "Active",
+    "github": [
+      "proven-metal"
+    ]
+  },
   "agnost-ai": {
     "name": "Agnost AI",
     "batch": "Summer 2026",
     "status": "Active",
     "github": [
       "AgnostAI"
+    ]
+  },
+  "levocred-ai": {
+    "name": "Levocred AI",
+    "batch": "Summer 2026",
+    "status": "Active",
+    "github": [
+      "levocred-ai"
     ]
   },
   "axelrod": {
@@ -20130,6 +19612,14 @@
       "PetrarchAI"
     ]
   },
+  "hillstar": {
+    "name": "HillStar",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "Hillstar-ai"
+    ]
+  },
   "onecli": {
     "name": "OneCLI",
     "batch": "Summer 2026",
@@ -20154,6 +19644,14 @@
       "robocurve"
     ]
   },
+  "sisyphus-labs": {
+    "name": "Sisyphus Labs",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "sisyphuslabs"
+    ]
+  },
   "hardware-intelligence": {
     "name": "hardware intelligence",
     "batch": "Summer 2026",
@@ -20170,12 +19668,12 @@
       "CautionHosting"
     ]
   },
-  "ufoai": {
-    "name": "UFO.ai",
+  "ernd": {
+    "name": "ernd",
     "batch": "Fall 2026",
     "status": "Active",
     "github": [
-      "ufo-ai"
+      "erndai"
     ]
   },
   "neomatter": {
@@ -20194,12 +19692,28 @@
       "experientiallabs"
     ]
   },
+  "simantic": {
+    "name": "Simantic",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "simantic-dev"
+    ]
+  },
   "conifer": {
     "name": "Conifer",
     "batch": "Summer 2026",
     "status": "Active",
     "github": [
       "ConiferKit"
+    ]
+  },
+  "voyager": {
+    "name": "Voyager",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "voyager-so"
     ]
   },
   "herdr": {
@@ -20210,6 +19724,14 @@
       "herdrdev"
     ]
   },
+  "summer-engine": {
+    "name": "Summer Engine",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "SummerEngine"
+    ]
+  },
   "sentient-os": {
     "name": "Sentient OS",
     "batch": "Fall 2026",
@@ -20218,12 +19740,36 @@
       "Sentient-OS-Labs"
     ]
   },
+  "adalat-ai": {
+    "name": "Adalat AI",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "adalat-ai-tech"
+    ]
+  },
   "saccade": {
     "name": "Saccade",
     "batch": "Fall 2026",
     "status": "Active",
     "github": [
       "Saccade-YC-F26"
+    ]
+  },
+  "outworld-labs": {
+    "name": "Outworld Labs",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "outworld-labs"
+    ]
+  },
+  "boat": {
+    "name": "Boat",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "ariana-dot-dev"
     ]
   },
   "inflection-space-systems": {
@@ -20265,14 +19811,6 @@
     "status": "Active",
     "github": [
       "nodus-compute"
-    ]
-  },
-  "bryel": {
-    "name": "Bryel",
-    "batch": "Fall 2026",
-    "status": "Active",
-    "github": [
-      "bryel-ai"
     ]
   },
   "truemile": {
@@ -20347,12 +19885,44 @@
       "Oasive"
     ]
   },
+  "ordo-labs": {
+    "name": "Ordo Labs",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "ordolabsai"
+    ]
+  },
   "lucebox": {
     "name": "Lucebox",
     "batch": "Winter 2027",
     "status": "Active",
     "github": [
       "Luce-Org"
+    ]
+  },
+  "oro-ai": {
+    "name": "ORO AI",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "ORO-AI"
+    ]
+  },
+  "fleety": {
+    "name": "Fleety",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "Fleetyai"
+    ]
+  },
+  "0security": {
+    "name": "0.security",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "0sec-labs"
     ]
   },
   "ploid": {
@@ -20371,6 +19941,14 @@
       "Rystic-Inc"
     ]
   },
+  "vorelios": {
+    "name": "Vorelios",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "Vorelios"
+    ]
+  },
   "dreamscale-labs": {
     "name": "Dreamscale Labs",
     "batch": "Fall 2026",
@@ -20387,6 +19965,14 @@
       "Pomerado"
     ]
   },
+  "everyapp": {
+    "name": "EveryApp",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "every-app"
+    ]
+  },
   "particularity": {
     "name": "Particularity",
     "batch": "Fall 2026",
@@ -20395,12 +19981,20 @@
       "Particularity-Inc"
     ]
   },
-  "sinter-systems": {
-    "name": "Sinter",
+  "graphide": {
+    "name": "Graphide",
     "batch": "Fall 2026",
     "status": "Active",
     "github": [
-      "sintersystems"
+      "GraphideHQ"
+    ]
+  },
+  "kanopy": {
+    "name": "Kanopy",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "KanopyAI"
     ]
   },
   "obsessiondb": {
@@ -20416,7 +20010,8 @@
     "batch": "Fall 2026",
     "status": "Active",
     "github": [
-      "uxduckhq"
+      "uxduckhq",
+      "uxduck"
     ]
   },
   "sona8": {
@@ -20427,20 +20022,28 @@
       "Sona8-com"
     ]
   },
-  "quippy": {
-    "name": "Quippy",
+  "index-law": {
+    "name": "Index Law",
     "batch": "Fall 2026",
     "status": "Active",
     "github": [
-      "quippy-app"
+      "IndexLaw"
     ]
   },
-  "composal": {
-    "name": "Composal",
+  "axonnic": {
+    "name": "Axonnic",
     "batch": "Fall 2026",
     "status": "Active",
     "github": [
-      "ComposalAI"
+      "Axonnic-Inc"
+    ]
+  },
+  "epsilab-com": {
+    "name": "Epsilab",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "EpsilabAI"
     ]
   },
   "caveman": {
@@ -20459,6 +20062,14 @@
       "acyclic-labs"
     ]
   },
+  "blinka": {
+    "name": "Blinka",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "Blinka-Tech"
+    ]
+  },
   "useterse": {
     "name": "Terse",
     "batch": "Fall 2026",
@@ -20467,12 +20078,20 @@
       "TerseAI"
     ]
   },
+  "graypass": {
+    "name": "GrayPass",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "graypass-org"
+    ]
+  },
   "cyclon": {
     "name": "Cyclon",
     "batch": "Fall 2026",
     "status": "Active",
     "github": [
-      "useoxygen"
+      "cyclondotai"
     ]
   },
   "ageospatial": {
@@ -20489,6 +20108,22 @@
     "status": "Active",
     "github": [
       "The-Agentic-Data-Co"
+    ]
+  },
+  "superserve": {
+    "name": "Superserve",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "superserve-ai"
+    ]
+  },
+  "tilo": {
+    "name": "Tilo",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "tilo-os"
     ]
   },
   "openhack": {
@@ -20553,6 +20188,94 @@
     "status": "Active",
     "github": [
       "spacesheep-dev"
+    ]
+  },
+  "gatherhq": {
+    "name": "GatherHQ",
+    "batch": "Fall 2026",
+    "status": "Active",
+    "github": [
+      "gobeheard"
+    ]
+  },
+  "xulux": {
+    "name": "Xulux",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "xulux-ai"
+    ]
+  },
+  "agentweb": {
+    "name": "AgentWeb",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "AgentWeb-Labs"
+    ]
+  },
+  "vibe-robotics": {
+    "name": "Vibe Robotics",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "viberobotics"
+    ]
+  },
+  "phase-robotics": {
+    "name": "Phase Robotics",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "phaserobotics"
+    ]
+  },
+  "asterline": {
+    "name": "Asterline",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "AsterlineTrading"
+    ]
+  },
+  "hiro-industries": {
+    "name": "HIRO Industries",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "HIRO-Industries"
+    ]
+  },
+  "melso": {
+    "name": "Melso",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "melso-ai"
+    ]
+  },
+  "jog": {
+    "name": "Jog",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "usejog"
+    ]
+  },
+  "pancake": {
+    "name": "Pancake",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "get-pancake"
+    ]
+  },
+  "infinilearn": {
+    "name": "Infinilearn",
+    "batch": "Winter 2027",
+    "status": "Active",
+    "github": [
+      "Infinilearn"
     ]
   }
 }
